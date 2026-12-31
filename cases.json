@@ -1,23 +1,142 @@
 [
-  [
+ [
+  {
+   "reserve_percent": 10,
+   "items": [
     {
-      "items": [
-        [
-          2,
-          10
-        ],
-        [
-          3,
-          5
-        ]
-      ]
+     "name": "Bricks",
+     "unit": "piece",
+     "quantity": 8000,
+     "unit_price": 0.12,
+     "waste_percent": 5
     },
     {
-      "total": "35"
+     "name": "Cement",
+     "unit": "bag",
+     "quantity": 60,
+     "unit_price": 5.5
+    },
+    {
+     "name": "Paint",
+     "unit": "litre",
+     "quantity": 40,
+     "unit_price": 4.25,
+     "waste_percent": 10
     }
-  ],
-  [
-    {},
-    null
-  ]
+   ]
+  },
+  {
+   "items": [
+    {
+     "name": "Bricks",
+     "unit": "piece",
+     "quantity_with_waste": 8400,
+     "cost": 1008,
+     "share_percent": 66.1
+    },
+    {
+     "name": "Cement",
+     "unit": "bag",
+     "quantity_with_waste": 60,
+     "cost": 330,
+     "share_percent": 21.6
+    },
+    {
+     "name": "Paint",
+     "unit": "litre",
+     "quantity_with_waste": 44,
+     "cost": 187,
+     "share_percent": 12.3
+    }
+   ],
+   "subtotal": 1525,
+   "reserve": 152.5,
+   "total": 1677.5
+  }
+ ],
+ [
+  {
+   "items": [
+    {
+     "name": "a",
+     "quantity": 0.1,
+     "unit_price": 3
+    },
+    {
+     "name": "b",
+     "quantity": 0.2,
+     "unit_price": 3
+    }
+   ]
+  },
+  {
+   "subtotal": 0.9,
+   "reserve": 0,
+   "total": 0.9
+  }
+ ],
+ [
+  {
+   "items": [
+    {
+     "name": "a",
+     "quantity": 0,
+     "unit_price": 3
+    }
+   ]
+  },
+  {
+   "total": 0
+  }
+ ],
+ [
+  {},
+  null
+ ],
+ [
+  {
+   "items": []
+  },
+  null
+ ],
+ [
+  {
+   "items": [
+    {
+     "name": "a",
+     "quantity": -1,
+     "unit_price": 3
+    }
+   ]
+  },
+  null
+ ],
+ [
+  {
+   "items": [
+    {
+     "name": "a",
+     "quantity": 1,
+     "unit_price": 3
+    },
+    {
+     "name": "a",
+     "quantity": 1,
+     "unit_price": 3
+    }
+   ]
+  },
+  null
+ ],
+ [
+  {
+   "items": [
+    {
+     "name": "a",
+     "quantity": 1
+    }
+   ]
+  },
+  null
+ ]
 ]

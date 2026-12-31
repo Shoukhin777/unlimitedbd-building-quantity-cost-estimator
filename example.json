@@ -1,12 +1,25 @@
 {
+  "reserve_percent": 10,
   "items": [
-    [
-      2,
-      10
-    ],
-    [
-      3,
-      5
-    ]
+    {
+      "name": "Bricks",
+      "unit": "piece",
+      "quantity": 8000,
+      "unit_price": 0.12,
+      "waste_percent": 5
+    },
+    {
+      "name": "Cement",
+      "unit": "bag",
+      "quantity": 60,
+      "unit_price": 5.5
+    },
+    {
+      "name": "Paint",
+      "unit": "litre",
+      "quantity": 40,
+      "unit_price": 4.25,
+      "waste_percent": 10
+    }
   ]
 }
